@@ -1,0 +1,19 @@
+{
+  "name": "openviking-proactive-memory",
+  "version": "1.0.0",
+  "description": "Automatically retrieves and injects relevant OpenViking memories to enhance agent context awareness",
+  "author": "Enhanced by OpenCode user",
+  "type": "skill",
+  "hooks": {
+    "on_start": "hooks/on_start.ts",
+    "before_tool": "hooks/before_tool.ts",
+    "on_message": "hooks/on_message.ts"
+  },
+  "config": {
+    "auto_search_on_start": true,
+    "search_interval_messages": 5,
+    "max_memories_to_inject": 3,
+    "min_relevance_score": 0.7,
+    "search_categories": ["memories", "resources", "skills"]
+  }
+}
